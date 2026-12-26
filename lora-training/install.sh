@@ -2,10 +2,10 @@
 set -euo pipefail
 
 # Fizgig (MOSS-Image LoRA training & Web UI) bootstrap installer for Google Colab (Linux).
-# Usage: FIZGIG_DIR=/content/Fizgig FIZGIG_REF=v9.7.7 bash lora-training/install.sh
+# Usage: FIZGIG_DIR=/content/Fizgig FIZGIG_REF=v10.0.0 bash lora-training/install.sh
 
 FIZGIG_DIR="${FIZGIG_DIR:-/content/Fizgig}"
-FIZGIG_REF="${FIZGIG_REF:-v9.7.7}"
+FIZGIG_REF="${FIZGIG_REF:-v10.0.0}"
 FIZGIG_REPO_URL="${FIZGIG_REPO_URL:-https://github.com/shootthesound/Fizgig.git}"
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 SHM_ROOT="${SHM_ROOT:-/dev/shm}"
