@@ -4,7 +4,7 @@
 
 ## 檔案說明
 
-- [`install.sh`](./install.sh)：於 `/content/Fizgig` 安裝固定版本 Fizgig（預設 `v9.7.7`）與獨立 `venv`，自動清除 Colab 的 `UV_SYSTEM_PYTHON` 干擾、設定 `DISABLE_CUDA=1`（`hqq` 相容）並驗證 CUDA 與 `bf16` 運算。
+- [`install.sh`](./install.sh)：於 `/content/Fizgig` 安裝固定版本 Fizgig（預設 `v10.0.0`）與獨立 `venv`，自動清除 Colab 的 `UV_SYSTEM_PYTHON` 干擾、設定 `DISABLE_CUDA=1`（`hqq` 相容）並驗證 CUDA 與 `bf16` 運算。
 - [`fizgig_moss.py`](./fizgig_moss.py)：提供 MOSS-Image 預設模型清單下載與 `user_data/prefs.json` 自動綁定、資料集 TOML 生成、兩階段快取與訓練命令建構（支援 `dop_adamw` 與 `muon_baseline`、`lora` / `lokr`），以及帶 `FIZGIG_PASSWORD` 認證的 Fizgig Web UI + TryCloudflare HTTP/2 啟動器。
 - [`fizgig_moss.ipynb`](./fizgig_moss.ipynb)：4 個 Cell 的 Colab 薄入口（同步倉庫與讀取 Secrets → 執行 `install.sh` → 下載 MOSS-Image 模型 → 啟動 Fizgig Web UI 或預覽 CLI 訓練指令）。
 
